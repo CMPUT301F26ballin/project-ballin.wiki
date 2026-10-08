@@ -1,4 +1,4 @@
-# Our current UI mockup and storyboard sequence
+### Our current UI mockup and storyboard sequence
 
 ## UI
 
