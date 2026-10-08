@@ -1,1 +1,5 @@
-Our current UI mockup 
+# Our current UI mockup and storyboard sequence
+
+## UI
+
+## Storyboard
