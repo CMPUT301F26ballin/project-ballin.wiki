@@ -4,4 +4,4 @@ Contains initial partial user stories, and it's estimated size in story points (
 
 ## Campsite Owner stories
 
-## Admin stories
+## [Admin stories](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/ProductBacklog.md)
