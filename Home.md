@@ -1,1 +1,25 @@
-Welcome to the project-ballin wiki!
+# Welcome to the project-ballin wiki!
+
+## Team Members:
+| **Name** | **CCID** | **Github Username** |
+| --- | --- | --- |
+| Peter Van Bussel | vanbusse | Pixel-Student-Peter |
+| Salix Lonsbury | lonsbury | Lazuli05 | 
+| Yuming Zhang | yuming7 | Yuming7 |
+| Mies Van Beek | mies | mietss |
+| Nicholas Guimaraes | nguimara | Nick-da-G |
+| Leighan Baroro | leighan | leighanbaroro12 |
+
+
+## Description:
+We are making a campsite reservation system application where: People can make reservations; Campsite owners can post their campsite(s) for a block of time, and allow everyone to join the waiting list for a certain period; A lottery system will be used to select the random people, and allow them to reserve the campsite.
+
+
+## Features:
+- Pooling System
+- Availability Schedule
+- QR Code Scanning
+- Firebase Integration
+- Multi-User Interactions
+- Image Uploads
+- Geolocation Support
