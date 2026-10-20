@@ -9,6 +9,6 @@ Our current UI mockup and storyboard sequence
 ## Storyboard
 [Admin Storyboard](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/UI_storyboards/Admin%20Usecase.pdf)\
 [Entrant Storyboard](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/UI_storyboards/Entrant%20Sample%20Usecase.pdf)\
-[Owner Storyboard 1](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/UI_storyboards/Owner%20Campsite%20Creation%20Storyboard.pdf)\
-[Owner Storyboard 2](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/UI_storyboards/Owner%20Lottery%20Storyboard.pdf)\
-[Owner Storyboard 3](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/UI_storyboards/Owner%20Messaging%20Storyboard.pdf)
+[Owner Campsite Creation Storyboard](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/UI_storyboards/Owner%20Campsite%20Creation%20Storyboard.pdf)\
+[Owner Lottery Storyboard](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/UI_storyboards/Owner%20Lottery%20Storyboard.pdf)\
+[Owner Messaging Storyboard](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/UI_storyboards/Owner%20Messaging%20Storyboard.pdf)
