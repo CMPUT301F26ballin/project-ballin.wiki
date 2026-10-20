@@ -7,3 +7,4 @@ Our current UI mockup and storyboard sequence
 
 
 ## Storyboard
+[Entrant Storyboard](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/UI_storyboards/Entrant%20Sample%20Usecase.pdf)\
