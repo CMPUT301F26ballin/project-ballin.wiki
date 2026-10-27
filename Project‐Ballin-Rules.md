@@ -1,5 +1,8 @@
 These are the rules every member in the organization will adhere to. This helps ensure consistency, avoid further problems, and more.
 
+## Good Style
+- Follow Kotlin's coding conventions and guidelines
+
 ## Pushes
 - To avoid merge conflicts as much as possible. Push any progress made on the app to main daily at the end of the day. 
 - If you push unfinished work, notify the group that you are still working on that portion of the code so no one else touches it. 
