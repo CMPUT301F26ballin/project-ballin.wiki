@@ -5,7 +5,7 @@ These are the rules every member in the organization will adhere to. This helps 
 
 ## Pushes
 - To avoid merge conflicts as much as possible. Push any progress made on the app to main daily at the end of the day. 
-- If you push unfinished work, notify the group that you are still working on that portion of the code so no one else touches it. 
+- Do not push buggy code. If you are pushing your code that is unfinished, comment it out so that the actual app runs. 
 
 ## Pull Requests
 - No one will merge their own pull requests onto main without express permission from other people. 
@@ -14,6 +14,7 @@ These are the rules every member in the organization will adhere to. This helps 
 
 ## Documentation
 - Document as you go, include Kdoc comments on every class that describe its role and parameters.
+- Let others in the group know what you are going to implement before you implement it.
 
 ## Adherence to Earlier Design and Updating Design
 - Follow the documents and diagrams we made earlier. 
