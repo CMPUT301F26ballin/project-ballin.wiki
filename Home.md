@@ -34,3 +34,5 @@ We are making a campsite reservation system application where: People can make r
 
 ### [Project-Ballin Rules](https://github.com/CMPUT301F26ballin/project-ballin/wiki/Project%E2%80%90Ballin-Rules)
 
+### [UML Class Diagram](https://github.com/CMPUT301F26ballin/project-ballin/wiki/UML-Class-Diagram)
+
