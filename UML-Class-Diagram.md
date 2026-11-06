@@ -1,1 +1,1 @@
-Our current UML Class Diagram
+Our current [UML Class Diagram](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/Project%20Ballin%20UML%20Class%20Diagram.pdf)
