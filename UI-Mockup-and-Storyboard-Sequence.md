@@ -2,7 +2,7 @@ Our current UI mockup and storyboard sequence
 
 ## UI
 [Admin UI](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/UI_storyboards/Admin%20Home%20Page%20View%20Ver%205.0.pdf)\
-[Entrant UI](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/UI_storyboards/Entrant%20Home%20Page%20View.pdf)\
+[Entrant UI](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/UI_storyboards/Updated%20Entrant%20Home%20Page%20View.pdf)\
 [Owner UI](https://github.com/CMPUT301F26ballin/project-ballin/blob/main/doc/design/UI_storyboards/Owner%20Home%20Page%20View-1.pdf)
 
 
