@@ -23,6 +23,7 @@ We are making a campsite reservation system application where: People can make r
 - Multi-User Interactions
 - Image Uploads
 - Geolocation Support
+- Messaging System
 
 ## Links to Other Pages
 
